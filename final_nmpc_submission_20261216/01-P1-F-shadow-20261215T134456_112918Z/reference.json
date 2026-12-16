@@ -1,0 +1,11 @@
+{
+  "final_goal": {
+    "goal_id": "parking_goal",
+    "x": -87.92910919093674,
+    "y": 58.95421128244409,
+    "yaw": 0.005890379699037052,
+    "target_speed": 0.0,
+    "valid": true,
+    "frame_id": "map"
+  }
+}

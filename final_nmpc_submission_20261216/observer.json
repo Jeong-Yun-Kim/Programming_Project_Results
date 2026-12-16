@@ -1,0 +1,104 @@
+[
+  {
+    "id": "20261215T101734_128023Z",
+    "same_stamp_receipt_ms": {
+      "matched": 540,
+      "road_proposals": 550,
+      "incomplete_or_duplicate_stamps": 10,
+      "proposal_router": {
+        "observed": {
+          "n": 540,
+          "min": -0.4753969988087192,
+          "median": 0.4403319999255473,
+          "max": 5.127495001943316
+        },
+        "negative": 2
+      },
+      "router_gate": {
+        "observed": {
+          "n": 540,
+          "min": -0.3278029980720021,
+          "median": 0.32236750121228397,
+          "max": 5.087320001621265
+        },
+        "negative": 1
+      },
+      "proposal_gate": {
+        "observed": {
+          "n": 540,
+          "min": 0.1305639998463448,
+          "median": 0.84285900084069,
+          "max": 5.500851999386214
+        },
+        "negative": 0
+      },
+      "proposal_converter": {
+        "observed": {
+          "n": 540,
+          "min": 0.2326239991816692,
+          "median": 1.1226110000279732,
+          "max": 6.823512001574272
+        },
+        "negative": 0
+      }
+    },
+    "road_solver": {
+      "count": 551,
+      "mean": 6.405802508235631,
+      "median": 6.092958003137028,
+      "p95": 9.837315001277602,
+      "max": 18.19858399903751
+    }
+  },
+  {
+    "id": "20261215T102849_873391Z",
+    "same_stamp_receipt_ms": {
+      "matched": 541,
+      "road_proposals": 550,
+      "incomplete_or_duplicate_stamps": 9,
+      "proposal_router": {
+        "observed": {
+          "n": 541,
+          "min": 0.063829000282567,
+          "median": 0.4262059992470313,
+          "max": 5.404802999692038
+        },
+        "negative": 0
+      },
+      "router_gate": {
+        "observed": {
+          "n": 541,
+          "min": -0.563522000447847,
+          "median": 0.3037569986190647,
+          "max": 3.976064999733353
+        },
+        "negative": 1
+      },
+      "proposal_gate": {
+        "observed": {
+          "n": 541,
+          "min": 0.12005399912595749,
+          "median": 0.7581159989058506,
+          "max": 5.541187998460373
+        },
+        "negative": 0
+      },
+      "proposal_converter": {
+        "observed": {
+          "n": 541,
+          "min": 0.17482700059190392,
+          "median": 1.0097360027430113,
+          "max": 5.952636001893552
+        },
+        "negative": 0
+      }
+    },
+    "road_solver": {
+      "count": 551,
+      "mean": 6.843201945590085,
+      "median": 6.445577000704361,
+      "p95": 10.320537501684157,
+      "max": 23.92680100092548
+    }
+  }
+]
